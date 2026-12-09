@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="732" viewBox="0 0 1200 732" role="img" aria-label="Skill status: Unity Lv 80, Unreal Engine Lv 75, Reverse Engineering Lv 90, Assembly x86-64 Lv 85, JavaScript and TypeScript Lv 75, Next.js and React Lv 75, Firebase Lv 75, Laravel and PHP Lv 75, MySQL Lv 70, HTML, CSS and Tailwind Lv 80">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1fb8"/>
+      <stop offset="1" stop-color="#05051a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1460ff"/>
+      <stop offset="1" stop-color="#2fe6ff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="732" rx="18"/></clipPath>
+    <style>
+      .t { font-family: 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', Impact, sans-serif; font-weight: 900; font-style: italic; }
+      .s { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; letter-spacing: 3px; }
+      .n { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="732" fill="url(#bg)"/>
+  <polygon points="940,0 1200,0 1200,732 780,732" fill="#1460ff" opacity="0.18"/>
+  <polygon points="900,0 912,0 752,732 740,732" fill="#2fe6ff" opacity="0.35"/>
+  <text x="56" y="78" class="t" font-size="54" fill="#ffffff">STATUS</text>
+  <rect x="300" y="52" width="840" height="4" fill="#2fe6ff"/>
+  <text x="1140" y="84" text-anchor="end" class="s" font-size="14" fill="#5ad0ff">SKILL LEVEL · MAX 99</text>
+  <g transform="translate(60 112) skewX(-14)"><rect width="264" height="28" fill="#2fe6ff"/></g>
+  <text x="74" y="132" class="s" font-size="15" fill="#05051a">GAME DEVELOPMENT</text>
+  <rect x="40" y="148" width="1120" height="38" fill="#ffffff" opacity="0.06"/>
+  <text x="74" y="174" class="n" font-size="21" fill="#ffffff">Unity</text>
+  <text x="570" y="174" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 80</tspan></text>
+  <g transform="translate(600 159) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="436" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="192" width="1120" height="38" fill="#ffffff" opacity="0.02"/>
+  <text x="74" y="218" class="n" font-size="21" fill="#ffffff">Unreal Engine</text>
+  <text x="570" y="218" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 75</tspan></text>
+  <g transform="translate(600 203) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="409" height="16" fill="url(#bar)"/>
+  </g>
+  <g transform="translate(60 254) skewX(-14)"><rect width="306" height="28" fill="#2fe6ff"/></g>
+  <text x="74" y="274" class="s" font-size="15" fill="#05051a">REVERSE ENGINEERING</text>
+  <rect x="40" y="290" width="1120" height="38" fill="#ffffff" opacity="0.06"/>
+  <text x="74" y="316" class="n" font-size="21" fill="#ffffff">Reverse Engineering</text>
+  <text x="570" y="316" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 90</tspan></text>
+  <g transform="translate(600 301) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="491" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="334" width="1120" height="38" fill="#ffffff" opacity="0.02"/>
+  <text x="74" y="360" class="n" font-size="21" fill="#ffffff">Assembly x86-64</text>
+  <text x="570" y="360" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 85</tspan></text>
+  <g transform="translate(600 345) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="464" height="16" fill="url(#bar)"/>
+  </g>
+  <g transform="translate(60 396) skewX(-14)"><rect width="250" height="28" fill="#2fe6ff"/></g>
+  <text x="74" y="416" class="s" font-size="15" fill="#05051a">WEB DEVELOPMENT</text>
+  <rect x="40" y="432" width="1120" height="38" fill="#ffffff" opacity="0.06"/>
+  <text x="74" y="458" class="n" font-size="21" fill="#ffffff">JavaScript &amp; TypeScript</text>
+  <text x="570" y="458" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 75</tspan></text>
+  <g transform="translate(600 443) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="409" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="476" width="1120" height="38" fill="#ffffff" opacity="0.02"/>
+  <text x="74" y="502" class="n" font-size="21" fill="#ffffff">Next.js &amp; React</text>
+  <text x="570" y="502" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 75</tspan></text>
+  <g transform="translate(600 487) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="409" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="520" width="1120" height="38" fill="#ffffff" opacity="0.06"/>
+  <text x="74" y="546" class="n" font-size="21" fill="#ffffff">Firebase</text>
+  <text x="570" y="546" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 75</tspan></text>
+  <g transform="translate(600 531) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="409" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="564" width="1120" height="38" fill="#ffffff" opacity="0.02"/>
+  <text x="74" y="590" class="n" font-size="21" fill="#ffffff">Laravel &amp; PHP</text>
+  <text x="570" y="590" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 75</tspan></text>
+  <g transform="translate(600 575) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="409" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="608" width="1120" height="38" fill="#ffffff" opacity="0.06"/>
+  <text x="74" y="634" class="n" font-size="21" fill="#ffffff">MySQL</text>
+  <text x="570" y="634" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 70</tspan></text>
+  <g transform="translate(600 619) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="382" height="16" fill="url(#bar)"/>
+  </g>
+  <rect x="40" y="652" width="1120" height="38" fill="#ffffff" opacity="0.02"/>
+  <text x="74" y="678" class="n" font-size="21" fill="#ffffff">HTML, CSS &amp; Tailwind</text>
+  <text x="570" y="678" text-anchor="end" class="t" font-size="15" fill="#5ad0ff">Lv<tspan class="t" font-size="24" fill="#ffffff"> 80</tspan></text>
+  <g transform="translate(600 663) skewX(-20)">
+    <rect width="540" height="16" fill="#05051a" opacity="0.7"/>
+    <rect width="436" height="16" fill="url(#bar)"/>
+  </g>
+  </g>
+</svg>
