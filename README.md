@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andhikamobius/warung-dika-mobile"><img src="assets/quests/08-warung-dika-mobile.svg" width="49%" alt="Quest 08: warung dika mobile (DART · C++ · CMAKE). A new quest has begun. Description coming soon."></a>
+  <a href="https://github.com/andhikamobius/warung-dika-mobile"><img src="assets/quests/08-warung-dika-mobile.svg" width="49%" alt="Quest 08: Warung Dika Mobile (FLUTTER · DART). A new quest has begun. Description coming soon."></a>
 </p>
 
 <p align="center">
