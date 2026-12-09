@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="P3R Indonesian Translation (Unreal Engine Modding): Indonesian translation mod for Persona 3 Reload (PC): game text extracted from Unreal Engine assets, translated with a custom glossary and repacked as a Reloaded-II mod.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1fb8"/>
+      <stop offset="1" stop-color="#05051a"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="260" rx="18"/></clipPath>
+    <style>
+      .t { font-family: 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', Impact, sans-serif; font-weight: 900; font-style: italic; }
+      .s { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; letter-spacing: 3px; }
+      .n { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+      .b { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <polygon points="980,0 1200,0 1200,260 820,260" fill="#1460ff" opacity="0.18"/>
+  <polygon points="940,0 952,0 792,260 780,260" fill="#2fe6ff" opacity="0.35"/>
+  <text x="1170" y="236" text-anchor="end" class="t" font-size="150" fill="#ffffff" opacity="0.07">01</text>
+  <g transform="translate(40 37) skewX(-14)"><rect width="152" height="27" fill="#ffffff"/></g>
+  <text x="56" y="58" class="s" font-size="13" fill="#05051a">MAIN QUEST</text>
+  <text x="40" y="118" class="t" font-size="40" fill="#ffffff">P3R Indonesian Translation</text>
+  <text x="40" y="152" class="s" font-size="14" fill="#2fe6ff">UNREAL ENGINE MODDING</text>
+  <text x="40" y="190" class="b" font-size="19" fill="#d9f6ff">Indonesian translation mod for Persona 3 Reload (PC): game text extracted from Unreal Engine</text>
+  <text x="40" y="218" class="b" font-size="19" fill="#d9f6ff">assets, translated with a custom glossary and repacked as a Reloaded-II mod.</text>
+  <rect x="0" y="254" width="1200" height="6" fill="#2fe6ff"/>
+  <text x="1160" y="58" text-anchor="end" class="s" font-size="13" fill="#5ad0ff">▸ REPO</text>
+  </g>
+</svg>
