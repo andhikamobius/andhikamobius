@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="P3R Indonesian Translation (Unreal Engine Modding): Indonesian translation mod for Persona 3 Reload (PC): game text extracted from Unreal Engine assets, translated with a custom glossary and repacked as a Reloaded-II mod.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Main quest: P3R Indonesian Translation (UNREAL ENGINE MODDING). Indonesian translation mod for Persona 3 Reload (PC): game text extracted from Unreal Engine assets, translated with a custom glossary and repacked as a Reloaded-II mod.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1fb8"/>
       <stop offset="1" stop-color="#05051a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1460ff"/>
+      <stop offset="1" stop-color="#2fe6ff"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="260" rx="18"/></clipPath>
     <style>

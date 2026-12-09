@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Andhika Eka Pratama - Game Developer and Reverse Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Andhika Eka Pratama — Game Developer · Reverse Engineer. Second Account Of Andhikaswitch.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05051a"/>
@@ -36,23 +36,16 @@
       @keyframes pulse { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
     </style>
   </defs>
-
   <g clip-path="url(#frame)">
     <rect width="1200" height="340" fill="url(#bg)"/>
-
-    <!-- water caustics -->
     <g fill="none" stroke="#5ad0ff" stroke-width="2">
       <ellipse class="ripple" cx="950" cy="170" rx="300" ry="120"/>
       <ellipse class="ripple2" cx="950" cy="170" rx="380" ry="160"/>
       <ellipse class="ripple" cx="950" cy="170" rx="460" ry="200" stroke-opacity="0.5"/>
     </g>
-
-    <!-- slanted menu panels -->
     <polygon points="760,0 1200,0 1200,340 640,340" fill="url(#panel)"/>
     <polygon points="700,0 724,0 604,340 580,340" fill="#2fe6ff" opacity="0.85"/>
     <polygon points="738,0 746,0 626,340 618,340" fill="#ffffff" opacity="0.6"/>
-
-    <!-- moon -->
     <circle cx="950" cy="150" r="130" fill="url(#glow)"/>
     <g class="moon">
       <circle cx="950" cy="150" r="74" fill="url(#moon)"/>
@@ -60,28 +53,18 @@
       <circle cx="978" cy="170" r="16" fill="#9fe3ff" opacity="0.4"/>
       <circle cx="948" cy="190" r="7" fill="#9fe3ff" opacity="0.45"/>
     </g>
-
-    <!-- huge faint watermark -->
     <text x="1180" y="330" text-anchor="end" class="t" font-size="120" fill="#ffffff" opacity="0.06">MOBIUS</text>
-
-    <!-- tag -->
     <g transform="translate(60 52) skewX(-14)">
-      <rect width="452" height="34" fill="#ffffff"/>
-      <rect x="452" width="12" height="34" fill="#2fe6ff"/>
+      <rect width="458" height="34" fill="#ffffff"/>
+      <rect x="458" width="12" height="34" fill="#2fe6ff"/>
     </g>
     <text x="78" y="75" class="s" font-size="16" fill="#05051a">SECOND ACCOUNT OF ANDHIKASWITCH</text>
-
-    <!-- name -->
     <text x="52" y="178" class="t" font-size="92" fill="#05051a" opacity="0.45">ANDHIKA</text>
     <text x="56" y="174" class="t" font-size="92" fill="#ffffff">ANDHIKA</text>
     <text x="60" y="232" class="t" font-size="50" fill="#2fe6ff">EKA PRATAMA</text>
-
-    <!-- role -->
     <rect x="60" y="256" width="6" height="28" fill="#2fe6ff"/>
     <text x="80" y="279" class="s" font-size="20" fill="#ffffff">GAME DEVELOPER · REVERSE ENGINEER</text>
     <text x="80" y="310" class="s" font-size="14" fill="#5ad0ff">KARAWANG · INDONESIA</text>
-
-    <!-- light sweep -->
     <g class="sweep"><polygon points="0,0 160,0 40,340 -120,340" fill="url(#shine)"/></g>
   </g>
 </svg>

@@ -1,0 +1,76 @@
+{
+  "github_user": "andhikamobius",
+
+  "banner": {
+    "tag": "SECOND ACCOUNT OF ANDHIKASWITCH",
+    "first_name": "ANDHIKA",
+    "last_name": "EKA PRATAMA",
+    "role": "GAME DEVELOPER · REVERSE ENGINEER",
+    "location": "KARAWANG · INDONESIA",
+    "watermark": "MOBIUS"
+  },
+
+  "about": {
+    "bio": "Game developer who loves taking things apart. I reverse engineer software and protection systems to understand how they work and where they break, and I build games and web apps on the side.",
+    "timeline": [
+      { "key": "EDU",  "text": "Informatics student",               "date": "2024 — NOW" },
+      { "key": "WORK", "text": "Digital Forensics Intern · Remote", "date": "AUG 2026 — NOW" },
+      { "key": "BASE", "text": "Karawang, Indonesia",               "date": "" }
+    ],
+    "notice": "SECOND ACCOUNT OF ANDHIKASWITCH · MY REPOSITORIES HAVE MOVED HERE"
+  },
+
+  "skills": [
+    { "cat": "GAME DEVELOPMENT",    "name": "Unity",                   "lv": 80 },
+    { "cat": "GAME DEVELOPMENT",    "name": "Unreal Engine",           "lv": 75 },
+    { "cat": "REVERSE ENGINEERING", "name": "Reverse Engineering",     "lv": 90 },
+    { "cat": "REVERSE ENGINEERING", "name": "Assembly x86-64",         "lv": 85 },
+    { "cat": "WEB DEVELOPMENT",     "name": "JavaScript & TypeScript", "lv": 75 },
+    { "cat": "WEB DEVELOPMENT",     "name": "Next.js & React",         "lv": 75 },
+    { "cat": "WEB DEVELOPMENT",     "name": "Firebase",                "lv": 75 },
+    { "cat": "WEB DEVELOPMENT",     "name": "Laravel & PHP",           "lv": 75 },
+    { "cat": "WEB DEVELOPMENT",     "name": "MySQL",                   "lv": 70 },
+    { "cat": "WEB DEVELOPMENT",     "name": "HTML, CSS & Tailwind",    "lv": 80 }
+  ],
+
+  "tech_stack": {
+    "title": "TECH STACK",
+    "subtitle": "TOOLS I WORK WITH",
+    "groups": [
+      { "cat": "GAME DEVELOPMENT",       "items": ["Unity", "Unreal Engine", "C#", "C++"] },
+      { "cat": "REVERSE ENGINEERING",    "items": ["Assembly x86-64", "Ghidra", "Cheat Engine", "Unreal Engine Modding"] },
+      { "cat": "WEB · MOBILE · DESKTOP", "items": ["JavaScript", "TypeScript", "React", "Next.js", "Firebase", "Laravel", "PHP", "MySQL", "Tailwind CSS", "Flutter", "Rust", "Vite"] }
+    ]
+  },
+
+  "quests": {
+    "_help": "Every public repo shows up as a card automatically (newest first, after the ones in 'order'). Card text comes from the repo's About description; 'overrides' can change title/stack/desc. 'exclude' hides repos. 'extra' adds cards that are not GitHub repos.",
+    "featured": "p3r-indonesian-translation",
+    "order": ["p3r-indonesian-translation", "Switch-Explorer", "warung-dika", "RongsokKu", "RongsokKu_Mobile", "ASEP-Asisten-Keuangan-Pintar", "Learning-Quest-Optimizer-RPG---Themed-Study-Tracker"],
+    "exclude": [],
+    "overrides": {
+      "p3r-indonesian-translation": { "title": "P3R Indonesian Translation", "stack": "UNREAL ENGINE MODDING" },
+      "Switch-Explorer": { "title": "Switch Explorer", "stack": "RUST" },
+      "RongsokKu": { "stack": "LARAVEL · MYSQL" },
+      "RongsokKu_Mobile": { "title": "RongsokKu Mobile", "stack": "FLUTTER · DART" },
+      "ASEP-Asisten-Keuangan-Pintar": { "title": "ASEP", "stack": "REACT · TYPESCRIPT · GEMINI" },
+      "Learning-Quest-Optimizer-RPG---Themed-Study-Tracker": { "title": "Learning Quest Optimizer", "stack": "REACT · VITE" }
+    },
+    "extra": [
+      {
+        "id": "warung-dika",
+        "title": "Warung Dika",
+        "stack": "NEXT.JS · FIREBASE",
+        "desc": "Point-of-sale app for a small shop: barcode scanning, AI product recognition from photos, works offline.",
+        "link": "https://warung-dika-iota.vercel.app/",
+        "kind": "LIVE SITE"
+      }
+    ]
+  },
+
+  "social": [
+    { "label": "LINKEDIN", "url": "https://www.linkedin.com/in/andhikaswitch/" }
+  ],
+
+  "footer": "Memento mori."
+}

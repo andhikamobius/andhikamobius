@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="290" viewBox="0 0 590 290" role="img" aria-label="Warung Dika (Next.Js · Firebase): Point-of-sale app for a small shop: barcode scanning, AI product recognition from photos, works offline.">
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="290" viewBox="0 0 590 290" role="img" aria-label="Quest 03: Warung Dika (NEXT.JS · FIREBASE). Point-of-sale app for a small shop: barcode scanning, AI product recognition from photos, works offline.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1fb8"/>
       <stop offset="1" stop-color="#05051a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1460ff"/>
+      <stop offset="1" stop-color="#2fe6ff"/>
     </linearGradient>
     <clipPath id="frame"><rect width="590" height="290" rx="18"/></clipPath>
     <style>
