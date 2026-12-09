@@ -36,6 +36,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/andhikamobius/warung-dika-mobile"><img src="assets/quests/08-warung-dika-mobile.svg" width="49%" alt="Quest 08: warung dika mobile (DART · C++ · CMAKE). A new quest has begun. Description coming soon."></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/andhikaswitch/"><img src="assets/social-linkedin.svg" width="320" alt="Social link: Linkedin"></a>
 </p>
 
